@@ -1,0 +1,8 @@
+# Compiled Java files
+*.class
+
+# SQLite database
+data/library.db
+
+# VS Code settings
+.vscode/
